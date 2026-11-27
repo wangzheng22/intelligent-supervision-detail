@@ -2,9 +2,9 @@
 
 贵州省公共资源交易大数据监督监管平台的预警详情界面。Vue 3 + Vite，样式写在 `src/styles.css`。
 
-打开页面：https://wangzheng22.github.io/intelligent-supervision-detail/
-
 代码仓库：https://github.com/wangzheng22/intelligent-supervision-detail
+
+在线打开并修改：https://stackblitz.com/github/wangzheng22/intelligent-supervision-detail
 
 ## 本地修改
 
